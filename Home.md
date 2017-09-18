@@ -69,6 +69,57 @@
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Not Found" }`
 
+----
+**Edit Patient**
+----
+  Edit Patient Information.
+
+* **URL**
+
+  /patient/v1/:HN
+
+* **Method**
+ 
+  `PUT`
+
+* **URL Params**
+
+  **Required:**
+  
+  `HN=[Integer]`
+
+  **Data Params**
+
+  {FirstName : Test}
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{ HN : 0091, FirstName : suthikiet, LastName : Vongna }`
+
+* **Error Response:**
+
+  * **Code:** 204 NO CONTENT <br />
+    **Content:** `{ error : "Not Found" }`
+
+OR
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Not Found" }`
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
 
   
 
