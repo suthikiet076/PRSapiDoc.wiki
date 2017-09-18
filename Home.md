@@ -102,7 +102,7 @@
   * **Code:** 204 NO CONTENT <br />
     **Content:** `{ error : "No content" }`
 
-OR
+  OR
 
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Not Found" }`
