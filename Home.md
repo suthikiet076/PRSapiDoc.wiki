@@ -35,3 +35,9 @@
 
   * **Code:** 409 Conflict <br />
     **Content:** `{ error : "exist HN !!!" }`
+
+**Search Patient**
+----
+  Get Patient information.
+
+* **URL**
