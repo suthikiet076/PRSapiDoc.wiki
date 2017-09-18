@@ -47,7 +47,7 @@
 
 * **Method**
 
-  'GET'
+  `GET`
 
 * **URL Rarams**
 
@@ -100,7 +100,7 @@
 * **Error Response:**
 
   * **Code:** 204 NO CONTENT <br />
-    **Content:** `{ error : "Not Found" }`
+    **Content:** `{ error : "No content" }`
 
 OR
 
