@@ -36,8 +36,23 @@
   * **Code:** 409 Conflict <br />
     **Content:** `{ error : "exist HN !!!" }`
 
+----
 **Search Patient**
 ----
   Get Patient information.
 
 * **URL**
+
+  /patient/v1/
+
+* **Method**
+
+  'GET'
+
+* **URL Rarams**
+
+  **Required:**
+
+  'HN=[Integer]'
+
+
