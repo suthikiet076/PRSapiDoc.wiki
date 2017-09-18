@@ -95,7 +95,7 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ HN : 0091, FirstName : suthikiet, LastName : Vongna }`
+    **Content:** `{ ok }`
 
 * **Error Response:**
 
@@ -106,9 +106,39 @@
 
   * **Code:** 404 NOT FOUND <br />
     **Content:** `{ error : "Not Found" }`
+----
+**Delete Patient**
+----
 
+  Delete Patient information
 
+* **URL**
 
+  /patient/v1/:HN
+
+* **Method**
+
+  `DELETE`
+
+* **URL Params**
+
+  **Required:**
+  
+  `HN=[Integer]`
+
+  **Data Params**
+
+  None
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{ ok }`
+
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND <br />
+    **Content:** `{ error : "Not Found" }`
 
 
 
