@@ -1,4 +1,4 @@
-# PRS API DOC
+# PRS API DOCUMENT
 **Create Patient**
 ----
   Create patient object into database.
