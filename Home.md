@@ -118,7 +118,7 @@
 
 * **Method**
 
-  `DELETE`
+  `PUT`
 
 * **URL Params**
 
@@ -128,7 +128,7 @@
 
   **Data Params**
 
-  None
+  None (change active_status to false)
 
 * **Success Response:**
 
